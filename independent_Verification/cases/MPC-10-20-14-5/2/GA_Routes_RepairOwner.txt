@@ -1,0 +1,21 @@
+# GA solution
+
+# Routes: complete route of each team
+# Each route starts at the depot.
+# An idle team is represented by [depot].
+# The artificial sink is not included.
+
+
+Routes = [
+    [3, 2, 6],  # Team 0
+    [3, 0, 5, 8],  # Team 1
+]
+
+# repair_owner: damaged edges repaired by each team
+# Each edge is represented by (u, v).
+# Only record damaged edges assigned to the corresponding team.
+
+repair_owner = [
+    [(2, 6)],  # Team 0
+    [(3, 0), (0, 5), (5, 8)],  # Team 1
+]

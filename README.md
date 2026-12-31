@@ -1,12 +1,10 @@
 # Independent verification of K-RCRP solutions
 
-[Download the verification package (.zip)](./Independent_Verification_Redacted.zip?raw=true)
-
 The package contains the road network data, repair plans, archived Gurobi logs and Python code needed to check solution feasibility and recalculate total team time (TC) for selected K-RCRP instances. The archive preserves the directory structure used by the scripts.
 
 ## Run the checks
 
-1. Download and extract the linked ZIP file.
+1. Download and extract the ZIP file.
 2. Open a terminal in the extracted `Independent_Verification` folder.
 3. Run the following command with Python 3.10 or later.
 

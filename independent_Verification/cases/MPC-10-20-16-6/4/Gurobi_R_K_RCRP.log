@@ -1,0 +1,93 @@
+
+Gurobi 12.0.2 (linux64) logging started Wed Jun 11 16:54:21 2025
+
+Set parameter LogFile to value "MPC_ARCP_r_KARP.log"
+Set parameter LazyConstraints to value 1
+Gurobi Optimizer version 12.0.2 build v12.0.2rc0 (linux64 - "Ubuntu 22.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  10800
+LazyConstraints  1
+
+Academic license [redacted] - for non-commercial use only - registered to [redacted]
+Optimize a model with 3189 rows, 1265 columns and 20349 nonzeros
+Model fingerprint: 0x50e1b24e
+Variable types: 245 continuous, 1020 integer (1020 binary)
+Coefficient statistics:
+  Matrix range     [2e-02, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+02]
+Presolve removed 456 rows and 116 columns
+Presolve time: 0.16s
+Presolved: 2733 rows, 1149 columns, 24617 nonzeros
+Variable types: 229 continuous, 920 integer (920 binary)
+
+Root relaxation: objective 0.000000e+00, 25 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0    -          -    0.00000      -     -    0s
+     0     0    1.98950    0   30          -    1.98950      -     -    0s
+     0     0    2.01600    0   21          -    2.01600      -     -    0s
+     0     0    2.01600    0   27          -    2.01600      -     -    0s
+     0     0    2.01600    0   28          -    2.01600      -     -    0s
+     0     0    2.01600    0   18          -    2.01600      -     -    0s
+     0     0    2.06349    0   52          -    2.06349      -     -    0s
+H    0     0                       8.7330000    2.06349  76.4%     -    0s
+H    0     0                       8.3390000    2.06349  75.3%     -    0s
+     0     0    2.08886    0   25    8.33900    2.08886  75.0%     -    0s
+     0     0    2.13625    0   41    8.33900    2.13625  74.4%     -    0s
+     0     0    2.13785    0   74    8.33900    2.13785  74.4%     -    0s
+     0     0    2.15587    0   98    8.33900    2.15587  74.1%     -    0s
+     0     0    2.15602    0   98    8.33900    2.15602  74.1%     -    0s
+     0     0    2.17166    0  129    8.33900    2.17166  74.0%     -    0s
+     0     0    2.17316    0  130    8.33900    2.17316  73.9%     -    0s
+     0     0    2.17392    0  126    8.33900    2.17392  73.9%     -    0s
+     0     0    2.17404    0  125    8.33900    2.17404  73.9%     -    0s
+     0     0    2.17761    0  110    8.33900    2.17761  73.9%     -    1s
+     0     0    2.17787    0   97    8.33900    2.17787  73.9%     -    1s
+     0     0    2.17874    0  114    8.33900    2.17874  73.9%     -    1s
+     0     0    2.17952    0  114    8.33900    2.17952  73.9%     -    1s
+     0     0    2.18059    0   98    8.33900    2.18059  73.9%     -    1s
+     0     0    2.18088    0   98    8.33900    2.18088  73.8%     -    1s
+     0     0    2.18088    0   98    8.33900    2.18088  73.8%     -    1s
+     0     0    2.18128    0   98    8.33900    2.18128  73.8%     -    1s
+     0     2    2.28641    0   98    8.33900    2.28641  72.6%     -    1s
+H  142   140                       4.6710000    2.28641  51.1%  48.2    2s
+H  238   236                       4.4910000    2.28641  49.1%  42.0    2s
+*  518   436              10       4.4200000    2.28641  48.3%  36.4    2s
+* 1019   722              27       4.2830000    2.29666  46.4%  35.4    2s
+* 1075   722              23       4.2240000    2.29666  45.6%  35.3    2s
+* 1372   931              17       3.9030000    2.37850  39.1%  34.4    2s
+* 1806  1067              33       3.5250000    2.42318  31.3%  34.2    2s
+* 1993  1070              34       3.1760000    2.42736  23.6%  33.9    2s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 2
+  Lift-and-project: 1
+  Cover: 38
+  Implied bound: 208
+  Clique: 11
+  MIR: 8
+  Flow cover: 7
+  Zero half: 26
+  RLT: 28
+  Relax-and-lift: 9
+  BQP: 3
+  Lazy constraints: 61
+
+Explored 3862 nodes (94860 simplex iterations) in 2.86 seconds (1.39 work units)
+Thread count was 32 (of 128 available processors)
+
+Solution count 10: 3.176 3.525 3.903 ... 8.733
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.176000000000e+00, best bound 3.176000000000e+00, gap 0.0000%
+
+User-callback calls 8856, time in user-callback 0.17 sec

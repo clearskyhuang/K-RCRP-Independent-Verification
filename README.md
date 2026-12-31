@@ -1,18 +1,18 @@
 # Independent verification of K-RCRP solutions
 
-The package contains the road network data, repair plans, archived Gurobi logs and Python code needed to check solution feasibility and recalculate total team time (TC) for selected K-RCRP instances. The archive preserves the directory structure used by the scripts.
+The [`independent_Verification`](./independent_Verification) folder contains the road network data, repair plans, archived Gurobi logs and Python code needed to check solution feasibility and recalculate total team time (TC) for selected K-RCRP instances.
 
 ## Run the checks
 
-1. Download and extract the ZIP file.
-2. Open a terminal in the extracted `Independent_Verification` folder.
+1. On the repository homepage, select **Code** and then **Download ZIP**. Extract the downloaded archive.
+2. Open a terminal in the `independent_Verification` subfolder of the extracted repository.
 3. Run the following command with Python 3.10 or later.
 
 ```sh
 python independent_objective_check.py
 ```
 
-The scripts use only the Python standard library. No Gurobi installation or license is required. See `readme.txt` inside the archive for the instance list, file formats and instructions for selecting individual cases.
+The scripts use only the Python standard library. No Gurobi installation or license is required. See `readme.txt` in the same folder for the instance list, file formats and instructions for selecting individual cases.
 
 ## What the program checks
 
